@@ -193,7 +193,7 @@ Note: If you try to set a rapid-fire mode on a button that is used by an enabled
 
 ## 8. Macros
 
-A macro plays back a pre-registered sequence of button actions when you press a designated pair of two buttons at the same time.
+A macro plays back a pre-registered sequence of button actions when you press two designated trigger buttons in a specified order: trigger button 1 first, then trigger button 2.
 
 ### 8.1 Macro specifications
 
@@ -298,7 +298,7 @@ Note: The distributed firmware and manuals are published on GitHub (see the link
 | Setting a macro gives an error | If a rapid-fire or other mode is set on a button used by the trigger or the steps, a conflict error occurs. Set those buttons to Normal mode first |
 | I cannot configure a button from the GUI | If the button is used by an enabled macro, an error occurs. Disable the macro first, or change the button assignment in the macro |
 | The board won't wake from sleep | Only HOME / A / ZL / ZR can wake the board. Other buttons do not wake it |
-| I want to restore the factory settings | Firmware v8 has no factory-reset operation in its button controls. To reset, flash Factory_Reset.uf2 from this repository using the same procedure as in "10. Firmware update". To change settings individually, use config mode button by button, or use the GUI |
+| I want to restore the factory settings | Firmware v9 has no factory-reset operation in its button controls. To reset, flash Factory_Reset.uf2 from this repository using the same procedure as in "10. Firmware update". To change settings individually, use config mode button by button, or use the GUI |
 
 ---
 
