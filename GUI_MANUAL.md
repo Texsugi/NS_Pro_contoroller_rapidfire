@@ -1,6 +1,6 @@
 # RENCON PC設定ツール 操作マニュアル
 
-**対象：RENCON v7 / RENCON Config GUI**
+**対象：RENCON v9 / RENCON Config GUI**
 
 本書では、PCブラウザーからUSB経由でRENCON本体に接続し、連射設定・RGB LED設定・マクロ設定を行う方法を説明します。
 
@@ -400,7 +400,7 @@ GUIの通信データ（デバッグ用）を確認してください。
 | 項目 | 内容 |
 |---|---|
 | 対象機器 | RENCON |
-| 対象ファームウェア | v7系 |
+| 対象ファームウェア | v9系 |
 | 設定ツール | RENCON Config GUI |
 | 通信方式 | USBシリアル |
 | 通信速度 | 115200 bps |
