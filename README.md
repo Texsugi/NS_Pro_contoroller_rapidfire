@@ -7,6 +7,8 @@ The contents are based on the actual firmware v8 implementation.
 
 Buy it here (BOOTH): https://xgames.booth.pm/items/6925334
 
+Buy it here (eBay): https://www.ebay.com/itm/137978080958
+
 ---
 
 ## Files in this repository
