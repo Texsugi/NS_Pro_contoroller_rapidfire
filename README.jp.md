@@ -7,6 +7,8 @@ Nintendo Switch 純正 Pro コントローラー専用 連射改造基板「RENC
 
 購入はこちら（BOOTH）：https://xgames.booth.pm/items/6925334
 
+購入はこちら（eBay）：https://www.ebay.com/itm/137978080958
+
 ---
 
 ## このリポジトリの配布ファイル
