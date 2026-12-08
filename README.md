@@ -1,9 +1,10 @@
-# RENCON User Manual (Board ver2.1 / Firmware v8)
+# RENCON User Manual (Board ver2.1 / Firmware v9 — Development Preview)
 
 [日本語版はこちら / Japanese version](README.jp.md)
 
-This is the user manual for **RENCON**, a rapid-fire mod board for the official Nintendo Switch Pro Controller (board ver2.1 / firmware v8).
-The contents are based on the actual firmware v8 implementation.
+This is the user manual for **RENCON**, a rapid-fire mod board for the official Nintendo Switch Pro Controller (board ver2.1 / firmware v9).
+
+> **Development preview:** v9 is currently published for preview and testing. It is not yet the stable release. Firmware and configuration GUI compatibility should be checked together; use the v9 GUI with v9 firmware.
 
 Buy it here (BOOTH): https://xgames.booth.pm/items/6925334
 
@@ -15,14 +16,14 @@ Buy it here (eBay): https://www.ebay.com/itm/137978080958
 
 | File | Contents |
 |---|---|
-| Rapidfire2.1_fw_v8.uf2 | **Current firmware (for board ver2.1)**. Use this one in normal cases |
-| RENCON_Config_GUI.zip | PC configuration GUI (see "6. PC Configuration GUI") |
+| Rapidfire2.1_fw_v9.uf2 | **v9 development-preview firmware (for board ver2.1)** |
+| RENCON_Config_GUI_v2.zip | v9 PC configuration GUI (see "6. PC Configuration GUI") |
 | GUI_MANUAL.md | Manual for the PC configuration GUI |
 | Factory_Reset.uf2 | Factory-reset firmware. Flashing it restores all settings to their initial state (see "13. Troubleshooting") |
 | Rapidfire_fw_v2.uf2 | Firmware for the old version (old board / previous generation) |
 | MicroPython_fw.uf2 | Firmware for the old version (old board / previous generation) |
 
-Note: For the current board ver2.1, use Rapidfire2.1_fw_v8.uf2. Do not use the old-version files on the current board.
+Note: v9 is a development preview. Do not treat it as the stable release. Use the v9 firmware and v9 GUI as a matching pair. Do not use the v8 GUI with v9 firmware.
 
 ---
 
@@ -194,7 +195,7 @@ Note: If you try to set a rapid-fire mode on a button that is used by an enabled
 
 ## 8. Macros
 
-A macro plays back a pre-registered sequence of button actions when you press a designated pair of two buttons at the same time.
+A macro plays back a pre-registered sequence of button actions when you press two designated trigger buttons in a specified order: trigger button 1 first, then trigger button 2.
 
 ### 8.1 Macro specifications
 
@@ -221,7 +222,11 @@ Macro settings are saved to flash memory and are kept even when the power is off
 
 ### 8.3 Starting and stopping a macro
 
-- **Start**: press the two designated buttons at the same time (the order does not matter, but **press the second button within 100 ms of the first**)
+- **Start**: press trigger button 1 first, then trigger button 2.
+- By default, trigger button 2 must be pressed within **100 ms** of trigger button 1.
+- If **"Unlimited timing (100 ms)"** is enabled in the GUI, the 100 ms limit is removed while trigger button 1 remains held. Trigger button 2 can then be pressed later.
+- If trigger button 1 is released before trigger button 2 is pressed, the pending trigger is cancelled.
+- Enabling unlimited timing forces **"Pass trigger buttons to the game"** ON.
 - While a macro is running, the two trigger buttons are not sent to the game (unless "pass through to the game" is enabled)
 - Once started, a macro will not restart until both trigger buttons have been released
 - **Stop**: while a macro is running, **pressing any button other than the trigger buttons** stops the macro (to prevent accidental stops, stop input is ignored for the first 300 ms after start)
@@ -291,11 +296,11 @@ Note: The distributed firmware and manuals are published on GitHub (see the link
 | Settings I made have reverted | Did you exit config mode by holding ZL for 5 seconds? Settings are saved when you exit. If you turn the power off while configuring, they are not saved |
 | I cannot change the rapid-fire speed | After selecting a button in config mode, change the ON time with + / - and the OFF time with R / L. When you reach the limits (ON 20–500 ms / OFF 50–500 ms), the LED blinks purple |
 | Rapid fire won't stop | Check whether the button is in Toggle mode. In Toggle mode, each press switches rapid fire ON/OFF. Also, in Rapid Fire mode, a double-click keeps the input ON while you hold the button |
-| A macro won't start | Check that the preset is enabled, that you are pressing the second trigger button within 100 ms of the first, and that all buttons used by the trigger and the steps are in Normal mode |
+| A macro won't start | Check that the preset is enabled, that trigger button 1 is pressed before trigger button 2, and that the timing setting is followed (within 100 ms by default, or while trigger button 1 remains held when unlimited timing is enabled). Also check that all buttons used by the trigger and the steps are in Normal mode |
 | Setting a macro gives an error | If a rapid-fire or other mode is set on a button used by the trigger or the steps, a conflict error occurs. Set those buttons to Normal mode first |
 | I cannot configure a button from the GUI | If the button is used by an enabled macro, an error occurs. Disable the macro first, or change the button assignment in the macro |
 | The board won't wake from sleep | Only HOME / A / ZL / ZR can wake the board. Other buttons do not wake it |
-| I want to restore the factory settings | Firmware v8 has no factory-reset operation in its button controls. To reset, flash Factory_Reset.uf2 from this repository using the same procedure as in "10. Firmware update". To change settings individually, use config mode button by button, or use the GUI |
+| I want to restore the factory settings | Firmware v9 has no factory-reset operation in its button controls. To reset, flash Factory_Reset.uf2 from this repository using the same procedure as in "10. Firmware update". To change settings individually, use config mode button by button, or use the GUI |
 
 ---
 
@@ -303,4 +308,4 @@ Note: The distributed firmware and manuals are published on GitHub (see the link
 
 - Product page (BOOTH): https://xgames.booth.pm/items/6925334
 - Manual, firmware and configuration GUI (GitHub): https://github.com/Texsugi/NS_Pro_contoroller_rapidfire
-- Firmware v8 source code (GitHub): https://github.com/Texsugi/pro16sw_v8
+- Firmware v9 source code (GitHub): https://github.com/Texsugi/pro16sw_v8
