@@ -8,7 +8,15 @@ This is the user manual for **RENCON**, a rapid-fire mod board for the official 
 
 Buy it here (BOOTH): https://xgames.booth.pm/items/6925334
 
+Pre-installed complete units (BOOTH): https://xgames.booth.pm/items/9334188
+
 Buy it here (eBay): https://www.ebay.com/itm/137978080958
+
+Pre-installed complete units (eBay): https://www.ebay.com/itm/137994229882
+
+Buy it here (Tindie): https://www.tindie.com/products/texhardware/switch-pro-controller-rapidfire-mod-pcb-rencon/
+
+Pre-installed complete units (Tindie): https://www.tindie.com/products/texhardware/switch-pro-controller-rencon-pre-installed/
 
 ---
 
@@ -306,6 +314,8 @@ Note: The distributed firmware and manuals are published on GitHub (see the link
 
 ## Links
 
-- Product page (BOOTH): https://xgames.booth.pm/items/6925334
+- Product page (BOOTH, board only): https://xgames.booth.pm/items/6925334
+- Pre-installed complete units (BOOTH): https://xgames.booth.pm/items/9334188
+- Product page (Tindie): https://www.tindie.com/products/texhardware/switch-pro-controller-rapidfire-mod-pcb-rencon/
 - Manual, firmware and configuration GUI (GitHub): https://github.com/Texsugi/NS_Pro_contoroller_rapidfire
 - Firmware v9 source code (GitHub): https://github.com/Texsugi/pro16sw_v8
