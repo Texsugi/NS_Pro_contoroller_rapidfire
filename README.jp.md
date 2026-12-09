@@ -8,8 +8,6 @@ Nintendo Switch 純正 Pro コントローラー専用 連射改造基板「RENC
 
 購入はこちら（BOOTH）：https://xgames.booth.pm/items/6925334
 
-完成品はこちら（BOOTH）：https://xgames.booth.pm/items/9334188
-
 購入はこちら（eBay）：https://www.ebay.com/itm/137978080958
 
 完成品はこちら（eBay）：https://www.ebay.com/itm/137994229882
@@ -315,7 +313,6 @@ PC と基板を USB ケーブルで接続すると、ブラウザ上の設定 GU
 ## 関連リンク
 
 - 商品ページ（BOOTH・基板単品）：https://xgames.booth.pm/items/6925334
-- 完成品（BOOTH）：https://xgames.booth.pm/items/9334188
 - 商品ページ（Tindie）：https://www.tindie.com/products/texhardware/switch-pro-controller-rapidfire-mod-pcb-rencon/
 - 説明書・ファームウェア・設定GUI（GitHub）：https://github.com/Texsugi/NS_Pro_contoroller_rapidfire
 - ファームウェア v9 ソースコード（GitHub）：https://github.com/Texsugi/pro16sw_v8
