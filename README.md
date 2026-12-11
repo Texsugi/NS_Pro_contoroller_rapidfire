@@ -276,7 +276,6 @@ Note: The distributed firmware and manuals are published on GitHub (see the link
 
 - All you need is one precision screwdriver. Tweezers make assembly easier
 - No modification of the controller body is required
-- Note: When replacing the board, the original vibration motor must be transplanted. If the motor is not used, the vibration function will not be available
 - Assembly and setup videos are published on YouTube:
   https://www.youtube.com/playlist?list=PLq0JCu-0TrIZ6aA_hGS-kB6uELTtWY_ja
 - Note: The videos cover the previous-generation board (RP2040 version). The functions differ from the current product (ver2.1 / RP2354), but the installation steps are the same for the current board. For the functions, please refer to this manual and the manual on GitHub
